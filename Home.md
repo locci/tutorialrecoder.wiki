@@ -50,7 +50,7 @@ Especificação do Trabalho
 3. A atividade pode ser feita em grupo.
 4. Todos os nomes dos integrantes do grupo devem ser escritos em um arquivo LEIAME.
 5. O manual de operação da ferramenta deve ser inserido no arquivo LEIAME
-6. Parra receber as bibliotecas do recoder mande um email para alexandre.locci@gmail.com
+6. Para receber as bibliotecas do recoder mande um email para alexandre.locci@gmail.com
 
 
 
